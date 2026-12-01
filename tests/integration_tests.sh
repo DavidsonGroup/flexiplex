@@ -15,7 +15,7 @@ echo "Test 2"
 # test prefixed UMI - sample read
 echo "Test 3"
 diff --color test_3_output.fastq \
-    <(../flexiplex -u \"??????????\" -b \"????????\" -x GTGGCCGATGTTTCGCATCGGCGTACGACT -k test_23_barcodes.txt -f 4 -e 1 test_3_input.fastq 2>/dev/null)
+    <(../flexiplex -u '??????????' -b '????????' -x GTGGCCGATGTTTCGCATCGGCGTACGACT -k test_23_barcodes.txt -f 4 -e 1 test_3_input.fastq 2>/dev/null)
 
 # test -a: an assigned read is reported exactly as it is without -a, with the
 # uncorrected barcode and UMI added to the comment as CR and UR
