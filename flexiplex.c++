@@ -260,7 +260,7 @@ std::string get_umi(const std::string &seq,
     return seq.substr(umi_start, umi_length) + umi_pad;
   } else if (umi_index == bc_index - 1) {
     // UMI right before BC
-    int bc_start = sliding_window_match ? left_bound + endDistance : read_to_subpatterns[bc_index];
+    int bc_start = sliding_window_match ? left_bound + endDistance - static_cast<int>(search_pattern[bc_index].second.length()) : read_to_subpatterns[bc_index];
     // umi should start umi_offset bases before BC
     int umi_offset = search_pattern[umi_index].second.length();
     if (bc_start < umi_offset) {
